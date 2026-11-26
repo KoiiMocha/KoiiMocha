@@ -5,7 +5,7 @@
 <details>
 <summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me</b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
 
-Hii! I'm Mocha, Koii, or any nickname I'd like!
+Hii! I'm Mocha, Koii, or any nickname I would like!
 
 <!-- Nested Dropdown 1 -->
 <details>
@@ -13,13 +13,24 @@ Hii! I'm Mocha, Koii, or any nickname I'd like!
 
 I’m naturally into lots of different media, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP
 
+<code>Social Media:</code>
+<a href="https://discord.com/users/1311987805257334827">Discord</a>,
+<a href="https://www.roblox.com/share?code=ca99f557c2aa1e45abeb2f3add75acf0&type=Profile&source=ProfileShare&stamp=1762187185697">Roblox</a>,
+<a href="https://www.pinterest.com/splittyy1">Pinterest</a>,
+<a href="https://open.spotify.com/playlist/5TkIYQvVd594fql1495sUj?si=y9MnSSX2QiSXnu00X6KOtA&pi=9At1Bq3lSAS64">Spotify</a>,
+<a href="https://www.tumblr.com/notfoundmocha">Tumblr</a>
+
 </details>
 
 <!-- Nested Dropdown 2 -->
 <details>
-<summary>&nbsp;&nbsp;&nbsp;<b>Before&nbsp;&nbsp;&nbsp;You&nbsp;&nbsp;&nbsp;Interact</b></summary>
+<summary>&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
 
-This is a work in progress, sorry. Please come back soon
+If you feel like interacting with me, please boop me a few times until I respond / whisper me (if my name includes “off-tab”) to interact / c(uddle) + h(ug) to interact without communication, while I may not respond for a few minutes I will eventually be back (hopefully..)
+
+During conversations, my words can come off awkward so I am sorry if it does as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me
+
+I have no dni, but there is a catch; if anyone bothers me / if they’re making me uncomfortable it is likely that I’ll hide them due to my personal reason!
 
 </details>
 
@@ -39,5 +50,5 @@ This is a work in progress, sorry. Please come back soon
   <img src="https://imglink.cc/cdn/0tOU1KjWj4.png">
   <img src="https://imglink.cc/cdn/BbKI19Zk8r.png">
 </div>
-<p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://rentry.co/splittyy1">Rentry</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
+<p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
 <br><br><br><br><br><p align="center">Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</p>
