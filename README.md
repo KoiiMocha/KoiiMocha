@@ -13,7 +13,7 @@ Hii! I'm Mocha, Koii, or any nickname I would like!
 
 I’m naturally into lots of different media, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP
 
-<code>Social Media:</code>
+<code>Social Media:</code><br>
 <a href="https://discord.com/users/1311987805257334827">Discord</a>,
 <a href="https://www.roblox.com/share?code=ca99f557c2aa1e45abeb2f3add75acf0&type=Profile&source=ProfileShare&stamp=1762187185697">Roblox</a>,
 <a href="https://www.pinterest.com/splittyy1">Pinterest</a>,
@@ -51,4 +51,4 @@ I have no dni, but there is a catch; if anyone bothers me / if they’re making 
   <img src="https://imglink.cc/cdn/BbKI19Zk8r.png">
 </div>
 <p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
-<br><br><br><br><br><p align="center">Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</p>
+<br><br><br><br><p align="center">Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</p>
