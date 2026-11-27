@@ -26,11 +26,11 @@ I’m naturally into lots of different media, especially Roblox media + ARGs/Web
 <details>
 <summary>&nbsp;&nbsp;&nbsp;‧₊˚♪ 𝄞₊˚⊹&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
 
-If you feel like interacting with me, please boop me a few times until I respond / whisper me (if my name includes “off-tab”) to interact / c(uddle) + h(ug) to interact without communication, while I may not respond for a few minutes I will eventually be back (hopefully..)
+If you feel like interacting with me, you can always boop me a few times until I respond / whisper me / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
 
-During conversations, my words can come off awkward so I am sorry if it does as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me
+During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me
 
-I have no dni, but there is a catch; if anyone bothers me / if they’re making me uncomfortable it is likely that I’ll hide them due to my personal reason!
+I have no dni, but there is a catch; if anyone bothers me / if they’re making me uncomfortable it is likely that I’ll hide / block them due to my personal reason!
 
 </details>
 
