@@ -24,7 +24,7 @@ I’m naturally into lots of different media, especially Roblox media + ARGs/Web
 
 <!-- Nested Dropdown 2 -->
 <details>
-<summary>&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
+<summary>&nbsp;&nbsp;&nbsp;‧₊˚♪ 𝄞₊˚⊹&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
 
 If you feel like interacting with me, please boop me a few times until I respond / whisper me (if my name includes “off-tab”) to interact / c(uddle) + h(ug) to interact without communication, while I may not respond for a few minutes I will eventually be back (hopefully..)
 
