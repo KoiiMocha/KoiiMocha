@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://imglink.cc/cdn/wkG4hY6e6s.png" alt="pink divider" width="500" />
+</p>
 <img src="https://imglink.cc/cdn/dYjTx7Mkb7.png" align="left" alt="Profile Image">
 <p align="center">꒰ა&nbsp;&nbsp;&nbsp;.✦ ݁˖&nbsp;&nbsp;<b>KoiiMocha</b>&nbsp;&nbsp;⊹ ࣪ ˖&nbsp;&nbsp;&nbsp;໒꒱</p>
 <p align="center">── ⟡&nbsp;&nbsp;&nbsp;Female&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;✿<br>17 / 5&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;ENTP&nbsp;&nbsp;&nbsp;4w5&nbsp;&nbsp;&nbsp;♪&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
@@ -51,4 +54,7 @@ I have no dni, but there is a catch; if anyone bothers me / if they’re making 
   <img src="https://imglink.cc/cdn/BbKI19Zk8r.png">
 </div>
 <p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
-<br><br><br><br><p align="center">Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</p>
+<p align="center"><sub>Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</sub></p>
+<p align="center">
+  <img src="https://imglink.cc/cdn/wkG4hY6e6s.png" alt="pink divider" width="500" />
+</p>
