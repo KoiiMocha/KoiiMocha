@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://imglink.cc/cdn/wkG4hY6e6s.png" alt="pink divider" width="500" />
+  <img src="https://imglink.cc/cdn/vN-galnD3G.png" alt="pink divider" width="500" />
 </p>
 <img src="https://imglink.cc/cdn/dYjTx7Mkb7.png" align="left" alt="Profile Image">
 <p align="center">꒰ა&nbsp;&nbsp;&nbsp;.✦ ݁˖&nbsp;&nbsp;<b>KoiiMocha</b>&nbsp;&nbsp;⊹ ࣪ ˖&nbsp;&nbsp;&nbsp;໒꒱</p>
@@ -56,5 +56,5 @@ I have no dni, but there is a catch; if anyone bothers me / if they’re making 
 <p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
 <p align="center"><sub>Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</sub></p>
 <p align="center">
-  <img src="https://imglink.cc/cdn/wkG4hY6e6s.png" alt="pink divider" width="500" />
+  <img src="https://imglink.cc/cdn/vN-galnD3G.png" alt="pink divider" width="500" />
 </p>
