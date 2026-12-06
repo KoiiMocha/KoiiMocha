@@ -3,7 +3,7 @@
 </p>
 <img src="https://imglink.cc/cdn/dYjTx7Mkb7.png" align="left" alt="Profile Image">
 <p align="center">꒰ა&nbsp;&nbsp;&nbsp;.✦ ݁˖&nbsp;&nbsp;<b>KoiiMocha</b>&nbsp;&nbsp;⊹ ࣪ ˖&nbsp;&nbsp;&nbsp;໒꒱</p>
-<p align="center">── ⟡&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;17 / 5&nbsp;&nbsp;&nbsp;✿<br>ENTP&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;4w5&nbsp;&nbsp;&nbsp;so / sp&nbsp;&nbsp;&nbsp;♪&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
+<p align="center">── ⟡&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;( 17 / 5 )&nbsp;&nbsp;&nbsp;✿<br>ENTP&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;4w5&nbsp;&nbsp;&nbsp;so / sp&nbsp;&nbsp;&nbsp;♪&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
 <div align="center">
 <details>
 <summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me</b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
