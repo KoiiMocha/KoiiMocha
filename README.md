@@ -6,15 +6,16 @@
 <p align="center">── ⟡&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;( 17 / 5 )&nbsp;&nbsp;&nbsp;✿<br>ENTP&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;4w5&nbsp;&nbsp;&nbsp;so / sp&nbsp;&nbsp;&nbsp;♬&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
 <div align="center">
 <details>
-<summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me</b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
+<summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me&nbsp;&nbsp;&nbsp;<i>!</i></b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
 
-Hii! I'm Mocha, Koii, or any nickname I would like!
+Hii! I'm Mocha, Koii, or any nickname I would like!<br>
+I like to draw sometimes, aside from drawing I also like writing notes :)
 
 <!-- Nested Dropdown 1 -->
 <details>
 <summary>&nbsp;&nbsp;&nbsp;<b>More&nbsp;&nbsp;&nbsp;Information</b></summary>
 
-I’m naturally into lots of different media, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP
+I’m naturally into lots of various medias, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP!
 
 <code>Social Media:</code><br>
 <a href="https://discord.com/users/1311987805257334827">Discord</a>,
@@ -31,9 +32,9 @@ I’m naturally into lots of different media, especially Roblox media + ARGs/Web
 
 If you feel like interacting with me, you can always boop me a few times until I respond / whisper me / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
 
-During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me
+During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me!
 
-I have no dni, but there is a catch; if anyone bothers me / if they’re making me uncomfortable it is likely that I’ll hide / block them due to my personal reason!
+I have no dni, but there is a catch; I block freely if anyone feels bothering to me
 
 </details>
 
