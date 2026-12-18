@@ -8,12 +8,15 @@
 <details>
 <summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me&nbsp;&nbsp;&nbsp;<i>!</i></b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
 
-Hii! I'm Mocha, Koii, or any nickname I would like!<br>
-I like to draw sometimes, aside from drawing I also like writing notes :)
+Latest updates: 18th December on a Friday, 2026.
 
 <!-- Nested Dropdown 1 -->
 <details>
 <summary>&nbsp;&nbsp;&nbsp;<b>More&nbsp;&nbsp;&nbsp;Information</b></summary>
+
+Hii! I'm Mocha, Koii, or any nickname I would like!<br>
+Mixed asian (Indonesian + Swedish), 269, FELV, melancholic-sanguine<br>
+I like drawing sometimes, but aside from drawing I also like writing (in my Notes app) ^_^
 
 I’m naturally into lots of various medias, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP!
 
@@ -30,9 +33,9 @@ I’m naturally into lots of various medias, especially Roblox media + ARGs/Webs
 <details>
 <summary>&nbsp;&nbsp;&nbsp;‧₊˚♪ 𝄞 ˚⊹&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
 
-If you feel like interacting with me, you can always boop me a few times until I respond / whisper me / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
+If you feel like interacting with me, you can always boop me a few times / whisper me / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
 
-During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to communicate. Please also consider talking with tone tags to avoid misunderstandings from me!
+During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to phrase sentences clearly. Please also consider talking with tone tags to avoid misunderstandings from me!
 
 I have no dni, but there is a catch; I block freely if anyone feels bothering to me
 
@@ -42,7 +45,7 @@ I have no dni, but there is a catch; I block freely if anyone feels bothering to
 <details>
 <summary>&nbsp;&nbsp;&nbsp;<b>Honorable&nbsp;&nbsp;&nbsp;Mentions</b></summary>
 
-<a href="https://github.com/HANASATOMINORIDESU">HANASATOMINORIDESU</a>, <a href="https://github.com/Xeraphieon">Xeraphieon</a>, and <a href="https://github.com/Beth-online">Beth-online</a> ^_^
+<a href="https://github.com/HANASATOMINORIDESU">HANASATOMINORIDESU</a>, <a href="https://github.com/Xeraphieon">Xeraphieon</a>, and <a href="https://github.com/Beth-online">Beth-online</a> :D
 
 </details>
 </details>
