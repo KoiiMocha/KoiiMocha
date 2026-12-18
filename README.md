@@ -18,7 +18,7 @@ Hii! I'm Mocha, Koii, or any nickname I would like!<br>
 Mixed asian (Indonesian + Swedish), 269, FELV, melancholic-sanguine<br>
 I like drawing sometimes, but aside from drawing I also like writing (in my Notes app) ^_^
 
-I’m naturally into lots of various medias, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP!
+I’m into lots of various medias, especially Roblox media + ARGs/Webseries, GIVE ME YOUR BEST!, Candlelit Hours, Minecraft media + ARGs, late july, midsummer, Girls’ Last Tour, Life Amiss SMP, and Unstable Universe SMP!
 
 <code>Social Media:</code><br>
 <a href="https://discord.com/users/1311987805257334827">Discord</a>,
@@ -33,11 +33,11 @@ I’m naturally into lots of various medias, especially Roblox media + ARGs/Webs
 <details>
 <summary>&nbsp;&nbsp;&nbsp;‧₊˚♪ 𝄞 ˚⊹&nbsp;&nbsp;&nbsp;<b>Pony&nbsp;&nbsp;&nbsp;Town&nbsp;&nbsp;&nbsp;Info</b></summary>
 
-If you feel like interacting with me, you can always boop me a few times / whisper me / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
+If you feel like interacting with me, you can always boop a few times / whisper / c(uddle) + h(ug) to interact, while I may not respond for a moment I will eventually be back (hopefully..)
 
-During conversations, I can come off awkward so I am sorry if I do, as I sometimes struggle to phrase sentences clearly. Please also consider talking with tone tags to avoid misunderstandings from me!
+During conversations, I can come off as awkward so I’m sorry if I do because I sometimes struggle to phrase things clearly. Please also consider using tone tags to avoid misunderstandings!
 
-I have no dni, but there is a catch; I block freely if anyone feels bothering to me
+I don’t often start chats, nor am I energetic over text, so please don't worry, I still enjoy your company! I have no dni, but there is a catch; I block freely if anyone feels bothering to me
 
 </details>
 
