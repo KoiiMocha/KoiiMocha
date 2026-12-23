@@ -31,7 +31,7 @@ I don’t often start chats, nor am I energetic over text, but please don't worr
 
 <!-- Nested Dropdown 2 -->
 <details>
-<summary>&nbsp;&nbsp;&nbsp;<b>𝄞 ˚⊹‧&nbsp;&nbsp;&nbsp;Honorable&nbsp;&nbsp;&nbsp;Mentions</b></summary>
+<summary>&nbsp;&nbsp;&nbsp;<b>Honorable&nbsp;&nbsp;&nbsp;Mentions&nbsp;&nbsp;&nbsp;𝄞 ˚⊹‧</b></summary>
 
 <a href="https://github.com/HANASATOMINORIDESU">HANASATOMINORIDESU</a>, <a href="https://github.com/Xeraphieon">Xeraphieon</a>, and <a href="https://github.com/Beth-online">Beth-online</a> :D
 
