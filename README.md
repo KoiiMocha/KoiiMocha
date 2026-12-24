@@ -3,7 +3,7 @@
 </p>
 <img src="https://imglink.cc/cdn/dYjTx7Mkb7.png" align="left" alt="Profile Image">
 <p align="center">꒰ა&nbsp;&nbsp;&nbsp;.✦ ݁˖&nbsp;&nbsp;<b>KoiiMocha</b>&nbsp;&nbsp;⊹ ࣪ ˖&nbsp;&nbsp;&nbsp;໒꒱</p>
-<p align="center">── ⟡&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;( 17 / 5 )&nbsp;&nbsp;&nbsp;✿<br>ISFP&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;4w5&nbsp;&nbsp;&nbsp;so / sp&nbsp;&nbsp;&nbsp;♬&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
+<p align="center">── ⟡&nbsp;&nbsp;&nbsp;<i>She / Her</i>&nbsp;&nbsp;&nbsp;<code>minor</code>&nbsp;&nbsp;&nbsp;( 17 / 5 )&nbsp;&nbsp;&nbsp;✿<br>ISFP&nbsp;&nbsp;&nbsp;𓎢𓎡&nbsp;&nbsp;&nbsp;9w1&nbsp;&nbsp;&nbsp;so / sp&nbsp;&nbsp;&nbsp;♬&nbsp;&nbsp;&nbsp;( ˶ˆᗜˆ˵ )</p>
 <div align="center">
 <details>
 <summary>&nbsp;&nbsp;&nbsp;𝜗𝜚&nbsp;&nbsp;&nbsp;<b>Click&nbsp;&nbsp;&nbsp;Me&nbsp;&nbsp;&nbsp;<i>!</i></b>&nbsp;&nbsp;&nbsp;˚ ♡ ｡˚</summary>
@@ -15,7 +15,7 @@
 <a href="https://open.spotify.com/playlist/5TkIYQvVd594fql1495sUj?si=y9MnSSX2QiSXnu00X6KOtA&pi=9At1Bq3lSAS64">Spotify</a>,
 <a href="https://www.tumblr.com/notfoundmocha">Tumblr</a>
 
-Latest updates: 23th December on a Wednesday, 2026.
+Latest updates: 24ht December on a Thursday, 2026. (Someone stop me from making frequent changes)
 
 <!-- Nested Dropdown 1 -->
 <details>
