@@ -15,7 +15,7 @@
 <a href="https://open.spotify.com/playlist/5TkIYQvVd594fql1495sUj?si=y9MnSSX2QiSXnu00X6KOtA&pi=9At1Bq3lSAS64">Spotify</a>,
 <a href="https://www.tumblr.com/notfoundmocha">Tumblr</a>
 
-<i>Last Update:</i> 24th December on a Thursday, 2026 at 12.15 PM. (Someone stop me from making frequent changes)
+<i>Last Update:</i> 25th December on a Friday, 2026 at 15.31 PM. (Someone stop me from making frequent changes)
 
 <!-- Nested Dropdown 1 -->
 <details>
@@ -45,7 +45,7 @@ I don’t often start chats, nor am I energetic over text, but please don't worr
   <img src="https://imglink.cc/cdn/0tOU1KjWj4.png">
   <img src="https://imglink.cc/cdn/BbKI19Zk8r.png">
 </div>
-<p align="center"><a href="https://splittyy1.straw.page">StrawPage</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
+<p align="center">StrawPage (WIP)&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
 <p align="center"><sub>Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</sub></p>
 <p align="center">
   <img src="https://imglink.cc/cdn/vN-galnD3G.png" alt="pink divider" width="500" />
