@@ -15,7 +15,7 @@
 <a href="https://open.spotify.com/playlist/5TkIYQvVd594fql1495sUj?si=y9MnSSX2QiSXnu00X6KOtA&pi=9At1Bq3lSAS64">Spotify</a>,
 <a href="https://www.tumblr.com/notfoundmocha">Tumblr</a>
 
-<i>Last Update:</i> 1st January on a Friday, 2026 at 12.32 PM.
+<i>Last Update:</i> 1st January on a Friday, 2027 at 12.32 PM.
 
 <!-- Nested Dropdown 1 -->
 <details>
