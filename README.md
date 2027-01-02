@@ -45,7 +45,7 @@ I don’t often start chats, nor am I energetic over text, but please don't worr
   <img src="https://imglink.cc/cdn/0tOU1KjWj4.png">
   <img src="https://imglink.cc/cdn/BbKI19Zk8r.png">
 </div>
-<p align="center"><a href="https://codepen.io/editor/KoiiMocha/pen/01a2d01a-5f0d-712f-addc-5a7c12a01636">My Site</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
+<p align="center"><a href="https://codepen.io/editor/KoiiMocha/pen/01a2d01a-5f0d-712f-addc-5a7c12a01636?orientation=left&panel=false&show=preview">My Site</a>&nbsp;&nbsp;&nbsp;//&nbsp;&nbsp;&nbsp;<a href="https://splittyy1.atabook.org">Atabook</a></p>
 <p align="center"><sub>Art credits: Art by @CiloRanko (TrNyteal)(1st stamp), art by @twcloudman (飞机云君)(2nd stamp), and art by @matchach (3rd stamp)</sub></p>
 <p align="center">
   <img src="https://imglink.cc/cdn/vN-galnD3G.png" alt="pink divider" width="500" />
